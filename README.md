@@ -1,6 +1,15 @@
 # Concepcion Integrated School (CIS) Management System
 
-An enterprise school management platform featuring self-service QR gate attendance kiosks, classroom teacher verification, official DepEd SF1 bulk student imports, academic setup, and grading analytics.
+An **academic capstone prototype** for a school management platform featuring self-service QR gate attendance kiosks, classroom teacher verification, DepEd SF1-compatible bulk student imports, academic setup, and grading analytics.
+
+---
+
+## Project Status and Disclaimer
+
+This project was developed for **academic capstone purposes** in collaboration with **Trisha Mae Martinez**. Its goal is to explore improvements in student attendance monitoring and centralized academic management alongside existing school systems and workflows.
+
+- **Prototype Status:** This system is an academic prototype and is **not deployed for official school operations**.
+- **Non-Official System:** It is intended solely to demonstrate a proposed solution. It is **not an official DepEd system** and is not a replacement for existing official school or Department of Education systems.
 
 ---
 
@@ -138,4 +147,4 @@ Refer to the [**Docker Deployment Guide**](documentation/01_environment_setup/DO
 
 ## 📄 License
 
-This software is developed for Concepcion Integrated School (CIS). All rights reserved.
+This software was developed as an academic capstone prototype modeling workflows for Concepcion Integrated School (CIS). All rights reserved.
